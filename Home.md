@@ -29,24 +29,20 @@
  
 Filmy 距上次更新来已有3年之久，也是最贴近原作者学习 ES2015 语法和实践的版本，由于[构建工具版本的过时](https://github.com/409915016/filmy/issues/5)，项目已经运行不起来了。
 
-在这次更新中，得益于近年来前端工程化项目思想突飞猛进，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理运用 Vuex 等核心插件。
+在这次更新中，得益于近年来前端突飞猛进工程化项目思想，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理地运用 Vuex 等核心插件。
 
 希望它能给前端初学者带来更好的示例，也欢迎您贡献出自己的想法。
 
 ## Quick start
 
-基于 `vue-cli` 构建，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 来解决依赖问题（或者 NPM）。
+项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
 
 ``` bash
 # install dependencies
 yarn
 
 # serve with hot reload at localhost:8080
-yarn run dev
-
-# build for production with minification
-yarn run build
-
+yarn serve
 ```
 
 1. 修改储存域名
