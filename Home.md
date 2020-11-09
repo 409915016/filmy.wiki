@@ -60,15 +60,15 @@ Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript �
     
 2. 运行构建脚本
 
-    项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
+项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
        
-       ``` bash
-       # install dependencies
-       yarn
-       
-       # serve with hot reload at localhost:8080
-       yarn serve
-       ```
+```cmd
+# install dependencies
+yarn
+
+# serve with hot reload at localhost:8080
+yarn serve
+```
 
 ## FAQ
 
