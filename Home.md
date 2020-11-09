@@ -32,7 +32,7 @@ Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript �
 
 在这次更新中，得益于近年来前端突飞猛进工程化项目思想，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理地运用 Vuex 等核心插件。
 
-希望它能给前端初学者带来更好的示例，也欢迎有想法的您贡献代码。
+希望它能成为前端初学者有帮助的学习项目，也欢迎有想法的您贡献代码。
 
 ## Quick start
 
