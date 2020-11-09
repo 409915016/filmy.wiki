@@ -36,58 +36,40 @@ Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript �
 
 ## Quick start
 
-项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
-
-``` bash
-# install dependencies
-yarn
-
-# serve with hot reload at localhost:8080
-yarn serve
-```
-
-1. 修改储存域名
+1. 添加 `.env` 环境配置文件
  
-- 构建生产版本时，按照原文具有三个入口：
-
-   - `init.html` 
-   - `admin.html` 
-   - `index.html` 
-   
-   请分别修改 `src/*.html` 中的 `window.qiniuBucketUrl` 为您的储存空间域名：
-   
-    ``` javascript
-    //src/*.html
-    window.qiniuBucketUrl = 'http://oq1ecwbwl.bkt.clouddn.com'
-    =>
-    window.qiniuBucketUrl = 'http://example.bkt.clouddn.com'
+    ```conf
+    VUE_APP_QINIU_ACCESS_KEY=****
+    VUE_APP_QINIU_SECRET_KEY=****
+    VUE_APP_QINIU_UPLOAD_URL=upload-z2.qiniup.com
+    VUE_APP_QINIU_BUCKET_NAME=pikapika
+    VUE_APP_QINIU_BUCKET_DOMAIN_NAME=img.pikapika.ink
+    VUE_APP_ADMIN_PASSWORD=admin
     ```
+    
+    下面表格描述了配置文件中每个变量的作用和含义：
+    
+    | 变量                              | 作用和含义 |
+    |----------------------------------|-------|
+    | VUE_APP_QINIU_ACCESS_KEY         | [七牛云 AccessKey](https://portal.qiniu.com/user/key) |
+    | VUE_APP_QINIU_SECRET_KEY         | [七牛云 SecretKey](https://portal.qiniu.com/user/key) |
+    | VUE_APP_QINIU_UPLOAD_URL         | [七牛云存储区域（bucket）](https://developer.qiniu.com/kodo/manual/1671/region-endpoint) |
+    | VUE_APP_QINIU_BUCKET_NAME        | 七牛云对象存储空间名称 |
+    | VUE_APP_QINIU_BUCKET_DOMAIN_NAME | 七牛云对象[存储空间域名](https://developer.qiniu.com/kodo/kb/5859/domain-name-to-access-the-storage-space) |
+    | VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码 |
+    
+2. 运行构建脚本
 
--  修改 `src\models\qiniu-bucket.js` 中 **4行 20行** 为您的储存空间名称。
+    项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
+       
+       ``` bash
+       # install dependencies
+       yarn
+       
+       # serve with hot reload at localhost:8080
+       yarn serve
+       ```
 
-    ``` javascript
-    //src\models\qiniu-bucket.js line 4, 20
-     mather 
-     => 
-     yourBucketName
-    ```
-
-2. 制作上传凭证 
-
-请上传一个名为 `secret-<password>.json` 的文件到您的储存空间中，用于项目中登陆、修改的验证
-`<password>` 是项目的管理密码。
-
- ``` javascript
- //secret-<password>.json
- {
-   "ak": "<ACCESS KEY>",
-   "sk": "<SECRET KEY>"
- }
- ```
- 
- `ACCESS KEY` 和 `SECRET KEY` 可以在 [七牛云个人中心 > 密钥管理](https://portal.qiniu.com/user/key)中找到。
- 
- 
 ## FAQ
 
 #### error incorrent zone, please use up-z2.qiniu.com
