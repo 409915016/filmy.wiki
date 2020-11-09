@@ -62,7 +62,7 @@ Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript �
 
 项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
        
-```cmd
+```bash
 # install dependencies
 yarn
 
