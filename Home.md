@@ -70,19 +70,14 @@ yarn
 yarn serve
 ```
 
+## Feature
+
+新版本同时也修复了遗留的问题：
+
+- [可配置的七牛云对象存储空间域名](https://github.com/409915016/filmy/issues/8#issuecomment-700409058)，避免出现域名不匹配导致上传失败问题；
+- [请求携带随机 URL 参数](https://github.com/409915016/filmy/issues/19)，避免获取到旧版的存储资源；
+
 ## FAQ
-
-#### error incorrent zone, please use up-z2.qiniu.com
-
-七牛云储存空间与上传域名不匹配的 Http Request 报错，
-根据 [存储区域](https://developer.qiniu.com/kodo/manual/1671/region-endpoint)，
-将 `node_modules\qiniu.js\dist\qiniu.js` 2108 行中 `up.qiniu.com` 为改为储存空间相对应的上传域名：
-
-``` javascript
-//node_modules\qiniu.js\dist\qiniu.js line 2108
-uploadUrl: 'up-z2.qiniu.com'
-```
-如果你使用的是**华南**区域，直接使用 `src/libs` 目录中我为你修改好的 `qiniu.js` 文件覆盖即可。
 
 #### 修改了分类或相册数据，然而在其他设备并没有生效？
 
