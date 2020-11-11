@@ -12,7 +12,7 @@
     <a href="https://github.com/iwillwen/filmy"><strong>iwillwen/filmy</strong></a>
     <br>
     <br>
-    是
+    Filmy 相册是
     <a href="http://www.broadview.com.cn/book/3621">《实战 ES2015》</a>
     一书第4章的实践案例，非常感谢原作者 小问。
 </p>
@@ -71,27 +71,26 @@ git clone https://github.com/409915016/filmy.git
 ```
 
 ### 添加 .env 环境配置文件
- 
-    ```conf
-    VUE_APP_QINIU_ACCESS_KEY=****
-    VUE_APP_QINIU_SECRET_KEY=****
-    VUE_APP_QINIU_UPLOAD_URL=upload-z2.qiniup.com
-    VUE_APP_QINIU_BUCKET_NAME=pikapika
-    VUE_APP_QINIU_BUCKET_DOMAIN_NAME=img.pikapika.ink
-    VUE_APP_ADMIN_PASSWORD=admin
-    ```
-    
-    下面表格描述了配置文件中每个变量的作用和含义：
-    
-    | 变量                              | 作用和含义 |
-    |----------------------------------|-------|
-    | VUE_APP_QINIU_ACCESS_KEY         | [七牛云 AccessKey](https://portal.qiniu.com/user/key) |
-    | VUE_APP_QINIU_SECRET_KEY         | [七牛云 SecretKey](https://portal.qiniu.com/user/key) |
-    | VUE_APP_QINIU_UPLOAD_URL         | [七牛云存储区域（bucket）](https://developer.qiniu.com/kodo/manual/1671/region-endpoint) |
-    | VUE_APP_QINIU_BUCKET_NAME        | 七牛云对象存储空间名称 |
-    | VUE_APP_QINIU_BUCKET_DOMAIN_NAME | 七牛云对象[存储空间域名](https://developer.qiniu.com/kodo/kb/5859/domain-name-to-access-the-storage-space) |
-    | VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码 |
-    
+
+```conf
+VUE_APP_QINIU_ACCESS_KEY=****
+VUE_APP_QINIU_SECRET_KEY=****
+VUE_APP_QINIU_UPLOAD_URL=upload-z2.qiniup.com
+VUE_APP_QINIU_BUCKET_NAME=pikapika
+VUE_APP_QINIU_BUCKET_DOMAIN_NAME=img.pikapika.ink
+VUE_APP_ADMIN_PASSWORD=admin
+```
+
+下面表格描述了配置文件中每个变量的作用和含义：
+
+| 变量                             | 作用和含义                                                                                                 |
+|----------------------------------|------------------------------------------------------------------------------------------------------------|
+| VUE_APP_QINIU_ACCESS_KEY         | [七牛云 AccessKey](https://portal.qiniu.com/user/key)                                                      |
+| VUE_APP_QINIU_SECRET_KEY         | [七牛云 SecretKey](https://portal.qiniu.com/user/key)                                                      |
+| VUE_APP_QINIU_UPLOAD_URL         | [七牛云存储区域（bucket）](https://developer.qiniu.com/kodo/manual/1671/region-endpoint)                   |
+| VUE_APP_QINIU_BUCKET_NAME        | 七牛云对象存储空间名称                                                                                     |
+| VUE_APP_QINIU_BUCKET_DOMAIN_NAME | 七牛云对象[存储空间域名](https://developer.qiniu.com/kodo/kb/5859/domain-name-to-access-the-storage-space) |
+| VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码                                                                                     |
 
 ## Development
 
@@ -133,27 +132,5 @@ yarn build
    
    清除 Local Storage 数据或许是最优解。由于本地存在了 Local Storage 数据，并不会去重新下载服务器上新的数据了，而是直接使用旧的数据。
    
-
- - **URL 问号传参刷新** 
-   
-   查看七牛云文档 [刷新缓存和生效时间](https://developer.qiniu.com/fusion/kb/1325/refresh-the-cache-and-the-effect-of-time)，
-   修改 `node_modules\qiniu.js\dist\qiniu.js` **1795行**中 `url` 参数的设置为：
-   
-   ``` javascript
-   //line 1795
-   url = utils.format('http://%s.qiniudn.com/%s?v=%s&token=%s', _this3.name, key, time, getToken);
-   ```
-   
-   太麻烦？直接使用 `src/libs` 目录中我为你修改好的 `qiniu.js` 文件覆盖即可。
-
- - **在七牛云存储上刷新**
-   
-   见七牛云文档 [刷新缓存和生效时间 - 二、在七牛云存储上刷新](https://developer.qiniu.com/fusion/kb/1325/refresh-the-cache-and-the-effect-of-time)
-  
-
-  
-  
-
-
 
 
