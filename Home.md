@@ -1,12 +1,13 @@
+
 <p align="center">
-  <a href="http://oq1ecwbwl.bkt.clouddn.com">
-    <img src="http://job.misaka.im/code/indeximage/filmy.png" width=800 height=426>
-  </a>
+    <a href="http://oq1ecwbwl.bkt.clouddn.com">
+        <img src="http://job.misaka.im/code/indeximage/filmy.png" width=800 height=426>
+    </a>
 
-  <h3 align="center">Filmy</h3>
+<h2 align="center">Filmy</h2>
 
-  <p align="center">
-    本项目源自
+<p align="center">
+    感谢
     <br>
     <a href="https://github.com/iwillwen/filmy"><strong>iwillwen/filmy</strong></a>
     <br>
@@ -14,29 +15,62 @@
     是
     <a href="http://www.broadview.com.cn/book/3621">《实战 ES2015》</a>
     一书第4章的实践案例，非常感谢原作者 小问。
-  </p>
+</p>
+
+<p align="center">
+    <a href="https://github.com/409915016/filmy/issues">
+        <img src="https://img.shields.io/github/issues/409915016/filmy" alt="issues">
+    </a>
+    <a href="https://github.com/409915016/filmy">
+        <img src="https://img.shields.io/github/forks/409915016/filmy" alt="forks">
+    </a>
+    <a href="https://github.com/409915016/filmy">
+        <img src="https://img.shields.io/github/stars/409915016/filmy" alt="stars">
+    </a>
+    <a href="https://github.com/409915016/filmy/blob/master/LICENSE">
+        <img src="https://img.shields.io/github/license/409915016/filmy" alt="license">
+    </a>
 </p>
 
 > 在这一章中，我们会以一个名为 Filmy 的个人摄影网站为开发项目，从整体功能设计、功能模块分隔等角度详细说明其开发过程。——《实战 ES2015》 P129
 
 ## Table of contents
 
- - [Why](#why)
- - [Quick start](#quick-start)
+ - [Introduction](#introduction)
+ - [Getting start](#getting-start)
+ - [Development](#development)
+ - [Release](#release)
+ - [Feature](#feature)
  - [FAQ](#faq)
  
-## Why
+## Introduction
  
-Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript 应用开发的原则，迁移并完成了2017 年版本。
+Filmy 相册距上回更新有三年之久，遵循原作者深入现代 JavaScript 应用开发的原则，迁移并完成了2017 年版本。
 但前端领域技术更新迭代之快，落后的构建工具也因技术的进步[被淘汰](https://github.com/409915016/filmy/issues/5)，2017年的版已经运行不起来了。
 
 在这次最新版本，得益于近年来前端突飞猛进工程化项目思想，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理地运用 Vuex 等核心插件。
 
 希望它能成为前端初学者有帮助的学习项目，也欢迎有想法的您贡献代码。
 
-## Quick start
+## Feature
 
-1. 添加 `.env` 环境配置文件
+新版本同时也修复了遗留的问题：
+
+- [可配置的七牛云对象存储空间域名](https://github.com/409915016/filmy/issues/8#issuecomment-700409058)，避免出现域名不匹配导致上传失败问题；
+- [请求携带随机 URL 参数](https://github.com/409915016/filmy/issues/19)，避免获取到旧版的存储资源；
+
+
+## Getting start
+
+开发或构建 Filmy 相册，至少需要 [Node.js 12.x](https://nodejs.org/en/) 运行环境，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 工具管理依赖
+
+### 复制项目到本地
+
+```bash
+git clone https://github.com/409915016/filmy.git
+```
+
+### 添加 .env 环境配置文件
  
     ```conf
     VUE_APP_QINIU_ACCESS_KEY=****
@@ -58,24 +92,30 @@ Filmy 距上回更新有三年之久，遵循原作者深入现代 JavaScript �
     | VUE_APP_QINIU_BUCKET_DOMAIN_NAME | 七牛云对象[存储空间域名](https://developer.qiniu.com/kodo/kb/5859/domain-name-to-access-the-storage-space) |
     | VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码 |
     
-2. 运行构建脚本
 
-项目基于 [Node.js](https://nodejs.org/en/) ，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 作为依赖管理工具
-       
+## Development
+
+### 安装依赖
+
 ```bash
 # install dependencies
 yarn
+```
 
+### 启动开发环境
+       
+```bash
 # serve with hot reload at localhost:8080
 yarn serve
 ```
 
-## Feature
+## Release
 
-新版本同时也修复了遗留的问题：
+### 构建发布版本
 
-- [可配置的七牛云对象存储空间域名](https://github.com/409915016/filmy/issues/8#issuecomment-700409058)，避免出现域名不匹配导致上传失败问题；
-- [请求携带随机 URL 参数](https://github.com/409915016/filmy/issues/19)，避免获取到旧版的存储资源；
+```bash
+yarn build 
+```
 
 ## FAQ
 
