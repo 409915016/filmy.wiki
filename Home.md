@@ -71,8 +71,6 @@ Filmy 相册距上回更新有三年之久，遵循原作者深入现代 JavaScr
 
 ## Getting start
 
-开发或构建 Filmy 相册，至少需要 [Node.js 12.x](https://nodejs.org/en/) 运行环境，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 工具管理依赖
-
 ### 复制项目到本地
 
 ```bash
@@ -102,6 +100,8 @@ VUE_APP_ADMIN_PASSWORD=admin
 | VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码                                                                                     |
 
 ## Release
+
+开发或构建 Filmy 相册，至少需要 [Node.js 12.x](https://nodejs.org/en/) 运行环境，建议使用 [Yarn](https://yarnpkg.com/zh-Hans/) 工具管理依赖
 
 ### 构建发布版本
 
