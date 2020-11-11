@@ -39,8 +39,8 @@
  - [Introduction](#introduction)
  - [Tech Stack](tech-stack)
  - [Getting start](#getting-start)
- - [Development](#development)
  - [Release](#release)
+ - [Development](#development)
  - [Feature](#feature)
  - [FAQ](#faq)
  - [License](#license)
@@ -101,6 +101,14 @@ VUE_APP_ADMIN_PASSWORD=admin
 | VUE_APP_QINIU_BUCKET_DOMAIN_NAME | 七牛云对象[存储空间域名](https://developer.qiniu.com/kodo/kb/5859/domain-name-to-access-the-storage-space) |
 | VUE_APP_ADMIN_PASSWORD           | Filmy 相册管理后台密码                                                                                     |
 
+## Release
+
+### 构建发布版本
+
+```bash
+yarn build 
+```
+
 ## Development
 
 ### 安装依赖
@@ -115,14 +123,6 @@ yarn
 ```bash
 # serve with hot reload at localhost:8080
 yarn serve
-```
-
-## Release
-
-### 构建发布版本
-
-```bash
-yarn build 
 ```
 
 ## FAQ
