@@ -37,20 +37,29 @@
 ## Table of contents
 
  - [Introduction](#introduction)
+ - [Tech Stack](tech-stack)
  - [Getting start](#getting-start)
  - [Development](#development)
  - [Release](#release)
  - [Feature](#feature)
  - [FAQ](#faq)
+ - [License](#license)
  
 ## Introduction
  
 Filmy 相册距上回更新有三年之久，遵循原作者深入现代 JavaScript 应用开发的原则，迁移并完成了2017 年版本。
-但前端领域技术更新迭代之快，落后的构建工具也因技术的进步[被淘汰](https://github.com/409915016/filmy/issues/5)，2017年的版已经运行不起来了。
+但前端领域技术更新迭代之快，落后的构建工具也因技术的进步[被淘汰](https://github.com/409915016/filmy/issues/5)，2017年的版本已经运行不起来了。
 
-在这次最新版本，得益于近年来前端突飞猛进工程化项目思想，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理地运用 Vuex 等核心插件。
+得益于近年来前端突飞猛进工程化项目思想，新版 Filmy 基于 Vue.js 开发的标准工具 [Vue CLI](https://cli.vuejs.org/zh/)创建，结合[官方文档](https://cn.vuejs.org/v2/guide/)合理地运用 Vuex 等核心插件。
 
 希望它能成为前端初学者有帮助的学习项目，也欢迎有想法的您贡献代码。
+
+## Tech Stack
+
+- Vue 2
+- Vue-Router
+- Vuex
+
 
 ## Feature
 
@@ -133,4 +142,5 @@ yarn build
    清除 Local Storage 数据或许是最优解。由于本地存在了 Local Storage 数据，并不会去重新下载服务器上新的数据了，而是直接使用旧的数据。
    
 
-
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2F409915016%2Ffilmy.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2F409915016%2Ffilmy?ref=badge_large)
